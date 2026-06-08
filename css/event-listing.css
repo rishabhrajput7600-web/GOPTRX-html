@@ -1,0 +1,37 @@
+.event__listing_tabbing ul {
+    padding: 0px;
+    margin: 0px;
+    position: relative;
+    column-gap: min(max(4.375rem, 11.25vw), 13.5rem);
+    overflow-x: auto;
+    white-space: nowrap;
+    flex-wrap: nowrap;
+    scrollbar-width: none;
+}
+
+.event__listing_tabbing::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 1px;
+    background: var(--theme-gray);
+}
+
+.event__listing_tabbing ul li {
+    padding-bottom: 20px;
+}
+
+.event__listing_tabbing ul li.active {
+    font-size: min(max(20px, 1.25vw), 1.5rem);
+    font-weight: 600;
+    color: var(--theme-orange);
+    border-bottom: 4px solid var(--theme-orange);
+    padding-bottom: 20px;
+}
+
+.event__listing_section .insights__wrapper {
+    padding-top: min(max(2.5rem, 2.604vw), 3.125rem);
+}

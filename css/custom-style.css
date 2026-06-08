@@ -1,0 +1,17 @@
+@charset "UTF-8";
+
+@import url("font.css");
+@import url("components.css");
+@import url("swiper-bundle.min.css");
+@import url("common.css");
+@import url("nav.css");
+@import url("footer.css");
+@import url("home.css");
+@import url("about-us.css");
+@import url("blog-listing.css");
+@import url("blog-detail.css");
+@import url("event-listing.css");
+@import url("event-detail.css");
+@import url("contact-us.css");
+@import url("dholera-sir.css");
+@import url("project.css");

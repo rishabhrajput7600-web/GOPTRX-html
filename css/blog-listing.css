@@ -1,0 +1,45 @@
+/* === Blog Listing Start === */
+.insights__wrapper .row {
+    row-gap: min(max(3.125rem, 2.604vw), 3.125rem);
+}
+
+.blog__listing_section .insights__wrapper {
+    padding-top: 0;
+}
+
+/* Pagination */
+.pagination__custom {
+    padding-top: min(max(1.875rem, 2.083vw), 2.5rem);
+    padding-bottom: min(max(1.5rem, 2.604vw), 3.125rem);
+    column-gap: min(max(0.875rem, 0.938vw), 1.125rem);
+}
+
+.pagination__custom li {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: min(max(1.875rem, 2.083vw), 2.5rem);
+    height: min(max(1.875rem, 2.083vw), 2.5rem);
+}
+
+.pagination__custom li.active {
+    width: min(max(2.875rem, 2.083vw), 2.5rem);
+    height: min(max(2.875rem, 2.083vw), 2.5rem);
+    background-color: var(--theme-yellow);
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+
+.pagination__custom li.active > * {
+    color: var(--theme-black);
+}
+
+.pagination__custom li > * {
+    color: var(--theme-yellow);
+    font-size: min(max(1rem, 1.146vw), 1.375rem);
+    font-weight: 400;
+}
+/* === Blog Listing End === */
